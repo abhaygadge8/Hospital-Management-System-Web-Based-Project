@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Doctor Dashboard</title>
+    <style>
+        body.doctor-body {
+            background-color: #e8fff4;
+            font-family: 'Segoe UI', sans-serif;
+            margin: 0;
+            padding: 0;
+        }
+
+        .container {
+            width: 80%;
+            margin: auto;
+            padding: 30px;
+            background: #ffffff;
+            border-radius: 8px;
+            box-shadow: 0 0 12px rgba(0, 0, 0, 0.1);
+            margin-top: 40px;
+        }
+
+        h1 {
+            color: #2e7d32;
+            margin-bottom: 10px;
+        }
+
+        .intro-text {
+            font-size: 1.1em;
+            color: #555;
+        }
+
+        .appointments-section, .info-section {
+            margin-top: 30px;
+        }
+
+        h2 {
+            color: #388e3c;
+        }
+
+        ul {
+            line-height: 1.8;
+            color: #444;
+        }
+
+        .btn {
+            padding: 10px 20px;
+            background-color: #2e7d32;
+            color: white;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+        }
+
+        .btn:hover {
+            background-color: #1b5e20;
+        }
+    </style>
+</head>
+<body class="doctor-body">
+    <div class="container">
+        <h1>Welcome, Doctor</h1>
+        <p class="intro-text">Here you can manage patient records, review appointments, and provide care guidelines.</p>
+
+        <section class="appointments-section">
+            <h2>View Patient Appointments</h2>
+            <form action="appointmentsViewerServlet" method="post">
+                <button type="submit" class="btn">View All Appointments</button>
+            </form>
+        </section>
+
+        <section class="info-section">
+            <h2>Health Tips & Precautions</h2>
+            <ul>
+                <li>Wash your hands regularly with soap and water.</li>
+                <li>Ensure patients follow up on vaccinations and medications.</li>
+                <li>Promote a balanced diet and regular exercise for recovery.</li>
+                <li>Encourage mask-wearing in crowded or clinical settings.</li>
+                <li>Maintain a clean and sanitized environment for all appointments.</li>
+            </ul>
+        </section>
+    </div>
+</body>
+</html>

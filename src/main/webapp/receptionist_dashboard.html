@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Receptionist Dashboard</title>
+    <style>
+        body.reception-body {
+            background-color: #fff8e1;
+            font-family: 'Segoe UI', sans-serif;
+            margin: 0;
+            padding: 0;
+        }
+
+        .container {
+            width: 85%;
+            margin: auto;
+            padding: 30px;
+            background: #ffffff;
+            border-radius: 10px;
+            box-shadow: 0 0 12px rgba(0, 0, 0, 0.1);
+            margin-top: 40px;
+        }
+
+        h1 {
+            color: #ff9800;
+            margin-bottom: 10px;
+        }
+
+        .intro-text {
+            font-size: 1.1em;
+            color: #555;
+        }
+
+        .appointments-section, .info-section {
+            margin-top: 30px;
+        }
+
+        h2 {
+            color: #e65100;
+        }
+
+        ul {
+            line-height: 1.8;
+            color: #444;
+        }
+
+        .btn {
+            padding: 10px 20px;
+            background-color: #fb8c00;
+            color: white;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+        }
+
+        .btn:hover {
+            background-color: #ef6c00;
+        }
+    </style>
+</head>
+<body class="reception-body">
+    <div class="container">
+        <h1>Welcome, Receptionist</h1>
+        <p class="intro-text">Here you can register new patients, manage appointments, and provide important care instructions to visitors.</p>
+
+        <section class="appointments-section">
+            <h2>View All Patient Appointments</h2>
+            <form action="appointmentViewerServlet" method="post">
+                <button type="submit" class="btn">View Appointments</button>
+            </form>
+        </section>
+
+        <section class="info-section">
+            <h2>General Hygiene & Safety Tips</h2>
+            <ul>
+                <li>Ensure all visitors and patients sanitize their hands at entry.</li>
+                <li>Keep the reception area clean and disinfected regularly.</li>
+                <li>Guide patients to maintain social distancing while waiting.</li>
+                <li>Politely enforce the use of face masks in the hospital premises.</li>
+                <li>Provide health awareness pamphlets for common diseases.</li>
+            </ul>
+        </section>
+    </div>
+</body>
+</html>
