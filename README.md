@@ -9,13 +9,13 @@ Secure login/signup for patients, doctors, and receptionists.
 
 Role-based dashboards with specific functionalities.
 
-Patient Management
+Patient Management:
 
 Patient registration and profile management.
 
 View medical history and reports.
 
-Appointment Management
+Appointment Management:
 
 Patients can book and view appointments.
 
